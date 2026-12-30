@@ -126,6 +126,8 @@ python check_base.py $WAN text_emb.pt             # real VAE and base model on o
 
 ## Licences
 
+Copyright 2026 The OpenTacWM Authors. The code in this repository is released under the [Apache License 2.0](LICENSE). This does not cover the data and models below, which keep their own terms:
+
 - SharpaDex-v1.0 is CC BY-NC 4.0 (non-commercial). Models trained on it should be treated accordingly.
 - `third_party/sharpawave-deform-encoder` is by Sharpa Group, Apache-2.0; see its `LICENSE` and `THIRD_PARTY_NOTICES.md`.
 - Wan2.2 is covered by its own licence.
