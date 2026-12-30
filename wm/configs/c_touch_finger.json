@@ -1,0 +1,24 @@
+{
+ "touch": "finger",
+ "touch_dim": 64,
+ "lora": 0,
+ "grad_ckpt": true,
+ "batch": 4,
+ "accum": 1,
+ "steps": 20000,
+ "warmup": 500,
+ "lr_new": 0.0001,
+ "lr_wan": 2e-05,
+ "shift": 5.0,
+ "ema": 0,
+ "text_drop": 0.1,
+ "finger_ratio": 0.3,
+ "contact_weight": 4.0,
+ "loss": {
+  "video": 1.0,
+  "deform": 0.5,
+  "wrench": 0.25
+ },
+ "log_every": 20,
+ "lean_optim": true
+}

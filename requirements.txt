@@ -1,0 +1,15 @@
+# versions used for the released code (Python 3.11, CUDA GPU)
+torch==2.7.1
+diffusers==0.35.2
+transformers==4.53.2
+accelerate
+safetensors
+sentencepiece
+protobuf
+timm==1.0.15
+huggingface_hub
+numpy>=2.0
+av==15.1.0
+pyarrow
+pandas
+matplotlib

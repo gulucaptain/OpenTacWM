@@ -1,0 +1,3964 @@
+[
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_04_30_15_04_50_train",
+  "split": "train",
+  "episodes": 410,
+  "frames": 302020,
+  "thumb_index_contact_h": 0.12
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_04_30_23_19_01_train",
+  "split": "test_seen",
+  "episodes": 90,
+  "frames": 64256,
+  "thumb_index_contact_h": 0.0462
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_01_15_48_26_train",
+  "split": "train",
+  "episodes": 100,
+  "frames": 67489,
+  "thumb_index_contact_h": 0.0302
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_01_18_45_32_train",
+  "split": "val",
+  "episodes": 99,
+  "frames": 62732,
+  "thumb_index_contact_h": 0.0256
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_01_19_38_22_train",
+  "split": "train",
+  "episodes": 100,
+  "frames": 60092,
+  "thumb_index_contact_h": 0.0289
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_01_21_10_00_train",
+  "split": "test_seen",
+  "episodes": 28,
+  "frames": 18180,
+  "thumb_index_contact_h": 0.0117
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_02_14_58_14_train",
+  "split": "train",
+  "episodes": 200,
+  "frames": 123084,
+  "thumb_index_contact_h": 0.1145
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_02_18_53_51_train",
+  "split": "train",
+  "episodes": 183,
+  "frames": 97240,
+  "thumb_index_contact_h": 0.1105
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_02_21_10_04_train",
+  "split": "test_seen",
+  "episodes": 6,
+  "frames": 3541,
+  "thumb_index_contact_h": 0.0055
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_02_21_35_13_train",
+  "split": "train",
+  "episodes": 96,
+  "frames": 49415,
+  "thumb_index_contact_h": 0.0526
+ },
+ {
+  "task": "assemble_gears_on_base",
+  "season": "season_POC22027_2026_05_11_10_50_55_train",
+  "split": "train",
+  "episodes": 176,
+  "frames": 135074,
+  "thumb_index_contact_h": 0.1273
+ },
+ {
+  "task": "close_kraft_paper_box",
+  "season": "season_POC22027_2026_05_15_15_35_22_train",
+  "split": "test_seen",
+  "episodes": 212,
+  "frames": 219004,
+  "thumb_index_contact_h": 0.1289
+ },
+ {
+  "task": "close_kraft_paper_box",
+  "season": "season_POC22027_2026_05_16_11_00_43_train",
+  "split": "train",
+  "episodes": 273,
+  "frames": 249002,
+  "thumb_index_contact_h": 0.1444
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22002_2026_07_01_16_45_48_train",
+  "split": "train",
+  "episodes": 79,
+  "frames": 219096,
+  "thumb_index_contact_h": 0.0997
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22002_2026_07_02_14_24_33_train",
+  "split": "test_seen",
+  "episodes": 39,
+  "frames": 86609,
+  "thumb_index_contact_h": 0.0415
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22002_2026_07_02_16_25_25_train",
+  "split": "train",
+  "episodes": 114,
+  "frames": 216755,
+  "thumb_index_contact_h": 0.1163
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22002_2026_07_03_10_25_36_train",
+  "split": "train",
+  "episodes": 191,
+  "frames": 366082,
+  "thumb_index_contact_h": 0.2324
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_25_15_34_10_train",
+  "split": "test_seen",
+  "episodes": 49,
+  "frames": 86146,
+  "thumb_index_contact_h": 0.0735
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_25_16_53_58_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 38404,
+  "thumb_index_contact_h": 0.0327
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_25_19_29_55_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 38844,
+  "thumb_index_contact_h": 0.0338
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_25_21_05_06_train",
+  "split": "val",
+  "episodes": 26,
+  "frames": 40717,
+  "thumb_index_contact_h": 0.0385
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_26_10_18_23_train",
+  "split": "train",
+  "episodes": 123,
+  "frames": 199238,
+  "thumb_index_contact_h": 0.1862
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_26_15_55_47_train",
+  "split": "train",
+  "episodes": 28,
+  "frames": 41904,
+  "thumb_index_contact_h": 0.0458
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22007_2026_03_26_20_17_56_train",
+  "split": "train",
+  "episodes": 57,
+  "frames": 69789,
+  "thumb_index_contact_h": 0.0348
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22018_2026_03_25_10_41_36_train",
+  "split": "train",
+  "episodes": 84,
+  "frames": 150094,
+  "thumb_index_contact_h": 0.0978
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22018_2026_03_26_20_54_04_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 35941,
+  "thumb_index_contact_h": 0.0252
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_24_19_43_06_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 94635,
+  "thumb_index_contact_h": 0.0391
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_10_13_37_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 11761,
+  "thumb_index_contact_h": 0.0077
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_10_39_38_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 55556,
+  "thumb_index_contact_h": 0.0147
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_13_43_06_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 75612,
+  "thumb_index_contact_h": 0.0193
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_15_18_05_train",
+  "split": "val",
+  "episodes": 28,
+  "frames": 56193,
+  "thumb_index_contact_h": 0.02
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_16_38_51_train",
+  "split": "test_seen",
+  "episodes": 19,
+  "frames": 34566,
+  "thumb_index_contact_h": 0.0107
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_25_20_21_24_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 17628,
+  "thumb_index_contact_h": 0.0049
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_26_10_30_22_train",
+  "split": "train",
+  "episodes": 29,
+  "frames": 56176,
+  "thumb_index_contact_h": 0.0209
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_26_13_42_32_train",
+  "split": "train",
+  "episodes": 42,
+  "frames": 68759,
+  "thumb_index_contact_h": 0.0279
+ },
+ {
+  "task": "deal_playing_cards",
+  "season": "season_POC22048_2026_06_26_15_01_54_train",
+  "split": "train",
+  "episodes": 10,
+  "frames": 14139,
+  "thumb_index_contact_h": 0.0061
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_14_14_02_50_train",
+  "split": "train",
+  "episodes": 108,
+  "frames": 223657,
+  "thumb_index_contact_h": 0.1204
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_14_22_54_04_train",
+  "split": "train",
+  "episodes": 134,
+  "frames": 197029,
+  "thumb_index_contact_h": 0.1339
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_15_22_15_47_train",
+  "split": "train",
+  "episodes": 61,
+  "frames": 127738,
+  "thumb_index_contact_h": 0.0456
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_17_19_39_20_train",
+  "split": "train",
+  "episodes": 31,
+  "frames": 74229,
+  "thumb_index_contact_h": 0.064
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_17_21_29_36_train",
+  "split": "val",
+  "episodes": 15,
+  "frames": 30687,
+  "thumb_index_contact_h": 0.028
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_20_14_08_28_train",
+  "split": "val",
+  "episodes": 15,
+  "frames": 26539,
+  "thumb_index_contact_h": 0.0136
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_20_19_16_40_train",
+  "split": "test_seen",
+  "episodes": 85,
+  "frames": 117530,
+  "thumb_index_contact_h": 0.0803
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_20_22_20_45_train",
+  "split": "train",
+  "episodes": 60,
+  "frames": 81608,
+  "thumb_index_contact_h": 0.0413
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22027_2026_05_30_20_33_04_train",
+  "split": "train",
+  "episodes": 70,
+  "frames": 97988,
+  "thumb_index_contact_h": 0.0695
+ },
+ {
+  "task": "fold_and_close_box",
+  "season": "season_POC22054_2026_05_13_10_57_31_train",
+  "split": "train",
+  "episodes": 118,
+  "frames": 256914,
+  "thumb_index_contact_h": 0.165
+ },
+ {
+  "task": "form_kraft_paper_box",
+  "season": "season_POC22027_2026_05_17_11_21_24_train",
+  "split": "train",
+  "episodes": 149,
+  "frames": 267568,
+  "thumb_index_contact_h": 0.1544
+ },
+ {
+  "task": "form_kraft_paper_box",
+  "season": "season_POC22027_2026_05_18_13_45_41_train",
+  "split": "train",
+  "episodes": 131,
+  "frames": 237166,
+  "thumb_index_contact_h": 0.1576
+ },
+ {
+  "task": "form_kraft_paper_box",
+  "season": "season_POC22027_2026_05_19_10_46_53_train",
+  "split": "train",
+  "episodes": 87,
+  "frames": 136193,
+  "thumb_index_contact_h": 0.0873
+ },
+ {
+  "task": "form_kraft_paper_box",
+  "season": "season_POC22027_2026_05_19_15_59_45_train",
+  "split": "test_seen",
+  "episodes": 53,
+  "frames": 83068,
+  "thumb_index_contact_h": 0.0545
+ },
+ {
+  "task": "form_kraft_paper_box",
+  "season": "season_POC22027_2026_05_19_19_20_34_train",
+  "split": "val",
+  "episodes": 35,
+  "frames": 51257,
+  "thumb_index_contact_h": 0.0415
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22050_2026_06_08_13_50_51_train",
+  "split": "train",
+  "episodes": 87,
+  "frames": 213541,
+  "thumb_index_contact_h": 0.1015
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22050_2026_06_09_10_26_11_train",
+  "split": "train",
+  "episodes": 64,
+  "frames": 129021,
+  "thumb_index_contact_h": 0.0074
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22050_2026_06_10_10_50_09_train",
+  "split": "test_seen",
+  "episodes": 25,
+  "frames": 54168,
+  "thumb_index_contact_h": 0.0298
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22050_2026_06_10_13_38_59_train",
+  "split": "train",
+  "episodes": 35,
+  "frames": 64044,
+  "thumb_index_contact_h": 0.0356
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22065_2026_06_10_16_34_45_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 3188,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22065_2026_06_10_19_27_18_train",
+  "split": "train",
+  "episodes": 43,
+  "frames": 73176,
+  "thumb_index_contact_h": 0.0495
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22065_2026_06_10_21_16_45_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 11128,
+  "thumb_index_contact_h": 0.0068
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22065_2026_06_10_21_29_24_train",
+  "split": "val",
+  "episodes": 18,
+  "frames": 28326,
+  "thumb_index_contact_h": 0.0187
+ },
+ {
+  "task": "pack_object_in_storage_bag",
+  "season": "season_POC22065_2026_06_11_10_42_43_train",
+  "split": "train",
+  "episodes": 31,
+  "frames": 67414,
+  "thumb_index_contact_h": 0.0332
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_16_14_26_34_train",
+  "split": "test_seen",
+  "episodes": 37,
+  "frames": 37859,
+  "thumb_index_contact_h": 0.0473
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_16_15_28_42_train",
+  "split": "train",
+  "episodes": 37,
+  "frames": 62745,
+  "thumb_index_contact_h": 0.016
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_16_17_00_51_train",
+  "split": "train",
+  "episodes": 38,
+  "frames": 35842,
+  "thumb_index_contact_h": 0.0496
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_16_19_31_33_train",
+  "split": "train",
+  "episodes": 42,
+  "frames": 36442,
+  "thumb_index_contact_h": 0.0479
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_16_20_38_39_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 45388,
+  "thumb_index_contact_h": 0.0132
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_17_10_36_40_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 30746,
+  "thumb_index_contact_h": 0.0133
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_17_15_12_43_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 14080,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22007_2026_03_17_16_44_43_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 28974,
+  "thumb_index_contact_h": 0.0273
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22018_2026_03_17_13_38_31_train",
+  "split": "train",
+  "episodes": 63,
+  "frames": 58036,
+  "thumb_index_contact_h": 0.0927
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22018_2026_03_17_19_52_23_train",
+  "split": "train",
+  "episodes": 57,
+  "frames": 52349,
+  "thumb_index_contact_h": 0.0953
+ },
+ {
+  "task": "place_pens_in_holder",
+  "season": "season_POC22018_2026_03_17_20_45_23_train",
+  "split": "val",
+  "episodes": 31,
+  "frames": 24813,
+  "thumb_index_contact_h": 0.0222
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_27_13_42_42_train",
+  "split": "train",
+  "episodes": 54,
+  "frames": 140615,
+  "thumb_index_contact_h": 0.0704
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_27_16_32_28_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 84118,
+  "thumb_index_contact_h": 0.0516
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_27_19_29_06_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 78803,
+  "thumb_index_contact_h": 0.039
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_28_14_31_42_train",
+  "split": "train",
+  "episodes": 64,
+  "frames": 157239,
+  "thumb_index_contact_h": 0.061
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_28_19_19_22_train",
+  "split": "train",
+  "episodes": 35,
+  "frames": 76517,
+  "thumb_index_contact_h": 0.0271
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_29_10_17_05_train",
+  "split": "train",
+  "episodes": 40,
+  "frames": 88590,
+  "thumb_index_contact_h": 0.0324
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_29_15_09_59_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 86872,
+  "thumb_index_contact_h": 0.0203
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_29_16_43_55_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 81599,
+  "thumb_index_contact_h": 0.0273
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_29_19_23_00_train",
+  "split": "test_seen",
+  "episodes": 50,
+  "frames": 135908,
+  "thumb_index_contact_h": 0.0489
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_30_10_43_13_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 57215,
+  "thumb_index_contact_h": 0.0188
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_30_13_38_01_train",
+  "split": "val",
+  "episodes": 38,
+  "frames": 78572,
+  "thumb_index_contact_h": 0.0268
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_30_15_21_47_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 50142,
+  "thumb_index_contact_h": 0.023
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_30_16_12_36_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 86318,
+  "thumb_index_contact_h": 0.0354
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_06_30_19_13_50_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 45043,
+  "thumb_index_contact_h": 0.019
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_07_01_10_55_37_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 48945,
+  "thumb_index_contact_h": 0.0184
+ },
+ {
+  "task": "play_tic_tac_toe",
+  "season": "season_POC22048_2026_07_01_13_41_34_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 21017,
+  "thumb_index_contact_h": 0.0102
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22018_2026_05_03_10_59_17_train",
+  "split": "train",
+  "episodes": 104,
+  "frames": 39553,
+  "thumb_index_contact_h": 0.0447
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22018_2026_05_03_14_19_09_train",
+  "split": "train",
+  "episodes": 93,
+  "frames": 34484,
+  "thumb_index_contact_h": 0.04
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22018_2026_05_03_15_33_19_train",
+  "split": "train",
+  "episodes": 113,
+  "frames": 38486,
+  "thumb_index_contact_h": 0.0375
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22018_2026_05_03_19_39_10_train",
+  "split": "train",
+  "episodes": 73,
+  "frames": 24263,
+  "thumb_index_contact_h": 0.0225
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_05_11_32_30_train",
+  "split": "train",
+  "episodes": 196,
+  "frames": 313316,
+  "thumb_index_contact_h": 0.1083
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_05_21_06_53_train",
+  "split": "train",
+  "episodes": 40,
+  "frames": 47736,
+  "thumb_index_contact_h": 0.0172
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_14_12_39_train",
+  "split": "test_seen",
+  "episodes": 26,
+  "frames": 52386,
+  "thumb_index_contact_h": 0.0261
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_15_34_37_train",
+  "split": "train",
+  "episodes": 50,
+  "frames": 83877,
+  "thumb_index_contact_h": 0.0527
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_16_55_57_train",
+  "split": "test_seen",
+  "episodes": 19,
+  "frames": 34020,
+  "thumb_index_contact_h": 0.0201
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_19_16_35_train",
+  "split": "train",
+  "episodes": 39,
+  "frames": 66734,
+  "thumb_index_contact_h": 0.0407
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_20_35_56_train",
+  "split": "test_seen",
+  "episodes": 14,
+  "frames": 21363,
+  "thumb_index_contact_h": 0.0148
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_06_21_24_02_train",
+  "split": "train",
+  "episodes": 14,
+  "frames": 22457,
+  "thumb_index_contact_h": 0.0175
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_07_14_01_01_train",
+  "split": "val",
+  "episodes": 26,
+  "frames": 40273,
+  "thumb_index_contact_h": 0.0301
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22027_2026_05_07_15_39_59_train",
+  "split": "train",
+  "episodes": 40,
+  "frames": 66777,
+  "thumb_index_contact_h": 0.0532
+ },
+ {
+  "task": "reposition_and_stack_blocks",
+  "season": "season_POC22048_2026_07_07_13_53_22_train",
+  "split": "train",
+  "episodes": 160,
+  "frames": 183609,
+  "thumb_index_contact_h": 0.1089
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_27_15_15_29_train",
+  "split": "test_unseen",
+  "episodes": 40,
+  "frames": 30949,
+  "thumb_index_contact_h": 0.013
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_27_16_36_19_train",
+  "split": "test_unseen",
+  "episodes": 64,
+  "frames": 51573,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_27_19_12_46_train",
+  "split": "test_unseen",
+  "episodes": 49,
+  "frames": 37176,
+  "thumb_index_contact_h": 0.0224
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_27_20_26_22_train",
+  "split": "test_unseen",
+  "episodes": 30,
+  "frames": 20122,
+  "thumb_index_contact_h": 0.0206
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_28_14_14_23_train",
+  "split": "test_unseen",
+  "episodes": 52,
+  "frames": 36136,
+  "thumb_index_contact_h": 0.0277
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_29_10_19_48_train",
+  "split": "test_unseen",
+  "episodes": 39,
+  "frames": 45212,
+  "thumb_index_contact_h": 0.008
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_29_14_11_21_train",
+  "split": "test_unseen",
+  "episodes": 32,
+  "frames": 33310,
+  "thumb_index_contact_h": 0.0044
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_29_16_13_53_train",
+  "split": "test_unseen",
+  "episodes": 26,
+  "frames": 31850,
+  "thumb_index_contact_h": 0.0043
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_29_20_30_58_train",
+  "split": "test_unseen",
+  "episodes": 22,
+  "frames": 26496,
+  "thumb_index_contact_h": 0.0049
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_31_11_00_08_train",
+  "split": "test_unseen",
+  "episodes": 10,
+  "frames": 8403,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_31_13_56_59_train",
+  "split": "test_unseen",
+  "episodes": 39,
+  "frames": 33558,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_31_15_55_41_train",
+  "split": "test_unseen",
+  "episodes": 24,
+  "frames": 20497,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_03_31_17_12_06_train",
+  "split": "test_unseen",
+  "episodes": 35,
+  "frames": 31891,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_04_01_10_47_59_train",
+  "split": "test_unseen",
+  "episodes": 10,
+  "frames": 9096,
+  "thumb_index_contact_h": 0.0046
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_04_01_13_47_49_train",
+  "split": "test_unseen",
+  "episodes": 46,
+  "frames": 35093,
+  "thumb_index_contact_h": 0.0224
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22007_2026_04_01_20_10_54_train",
+  "split": "test_unseen",
+  "episodes": 43,
+  "frames": 30477,
+  "thumb_index_contact_h": 0.0141
+ },
+ {
+  "task": "rotate_bottle_cap",
+  "season": "season_POC22021_2026_04_01_15_54_06_train",
+  "split": "test_unseen",
+  "episodes": 22,
+  "frames": 15856,
+  "thumb_index_contact_h": 0.0119
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_20_15_22_22_train",
+  "split": "train",
+  "episodes": 36,
+  "frames": 49170,
+  "thumb_index_contact_h": 0.0197
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_20_16_34_28_train",
+  "split": "train",
+  "episodes": 29,
+  "frames": 44372,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_20_19_29_06_train",
+  "split": "test_seen",
+  "episodes": 22,
+  "frames": 27182,
+  "thumb_index_contact_h": 0.0132
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_20_20_14_48_train",
+  "split": "train",
+  "episodes": 16,
+  "frames": 22319,
+  "thumb_index_contact_h": 0.0033
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_21_11_07_17_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 16238,
+  "thumb_index_contact_h": 0.0111
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_21_13_44_44_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 30372,
+  "thumb_index_contact_h": 0.0213
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_21_15_22_53_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 28969,
+  "thumb_index_contact_h": 0.0212
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_21_16_28_09_train",
+  "split": "val",
+  "episodes": 20,
+  "frames": 23996,
+  "thumb_index_contact_h": 0.0147
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22018_2026_04_21_17_16_47_train",
+  "split": "train",
+  "episodes": 55,
+  "frames": 63594,
+  "thumb_index_contact_h": 0.0499
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22027_2026_04_22_15_11_05_train",
+  "split": "train",
+  "episodes": 64,
+  "frames": 63456,
+  "thumb_index_contact_h": 0.0473
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22027_2026_04_22_16_15_10_train",
+  "split": "train",
+  "episodes": 79,
+  "frames": 76623,
+  "thumb_index_contact_h": 0.0578
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22027_2026_04_22_19_14_11_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 18401,
+  "thumb_index_contact_h": 0.0129
+ },
+ {
+  "task": "scoop_salt_from_jar_into_cup",
+  "season": "season_POC22027_2026_04_22_20_29_53_train",
+  "split": "test_seen",
+  "episodes": 23,
+  "frames": 20732,
+  "thumb_index_contact_h": 0.0166
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_21_19_31_17_train",
+  "split": "test_unseen",
+  "episodes": 100,
+  "frames": 93653,
+  "thumb_index_contact_h": 0.0273
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_22_10_47_55_train",
+  "split": "test_unseen",
+  "episodes": 70,
+  "frames": 73467,
+  "thumb_index_contact_h": 0.0289
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_22_13_44_11_train",
+  "split": "test_unseen",
+  "episodes": 107,
+  "frames": 95944,
+  "thumb_index_contact_h": 0.0505
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_22_15_57_12_train",
+  "split": "test_unseen",
+  "episodes": 71,
+  "frames": 62307,
+  "thumb_index_contact_h": 0.0262
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_22_19_18_26_train",
+  "split": "test_unseen",
+  "episodes": 89,
+  "frames": 71391,
+  "thumb_index_contact_h": 0.0338
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_23_10_27_00_train",
+  "split": "test_unseen",
+  "episodes": 50,
+  "frames": 44359,
+  "thumb_index_contact_h": 0.0239
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_23_13_49_04_train",
+  "split": "test_unseen",
+  "episodes": 33,
+  "frames": 28370,
+  "thumb_index_contact_h": 0.0092
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_23_15_33_21_train",
+  "split": "test_unseen",
+  "episodes": 98,
+  "frames": 76649,
+  "thumb_index_contact_h": 0.0276
+ },
+ {
+  "task": "staple_paper",
+  "season": "season_POC22048_2026_06_23_19_19_14_train",
+  "split": "test_unseen",
+  "episodes": 77,
+  "frames": 59113,
+  "thumb_index_contact_h": 0.0234
+ },
+ {
+  "task": "clean_garment_with_lint_roller",
+  "season": "season_POC22048_2026_05_26_10_22_39_train",
+  "split": "train",
+  "episodes": 510,
+  "frames": 505009,
+  "thumb_index_contact_h": 0.0424
+ },
+ {
+  "task": "clean_garment_with_lint_roller",
+  "season": "season_POC22048_2026_05_27_11_20_38_train",
+  "split": "train",
+  "episodes": 128,
+  "frames": 108426,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "clean_garment_with_lint_roller",
+  "season": "season_POC22048_2026_05_27_15_49_10_train",
+  "split": "train",
+  "episodes": 172,
+  "frames": 124414,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "clean_knife_with_cloth",
+  "season": "season_POC22027_2026_05_11_19_44_24_train",
+  "split": "train",
+  "episodes": 159,
+  "frames": 141784,
+  "thumb_index_contact_h": 0.035
+ },
+ {
+  "task": "clean_knife_with_cloth",
+  "season": "season_POC22027_2026_05_12_20_27_08_train",
+  "split": "train",
+  "episodes": 133,
+  "frames": 104503,
+  "thumb_index_contact_h": 0.0164
+ },
+ {
+  "task": "clean_plate_with_eraser",
+  "season": "season_POC22027_2026_04_17_11_01_59_train",
+  "split": "train",
+  "episodes": 26,
+  "frames": 18393,
+  "thumb_index_contact_h": 0.0067
+ },
+ {
+  "task": "clean_plate_with_eraser",
+  "season": "season_POC22027_2026_04_18_10_54_31_train",
+  "split": "train",
+  "episodes": 39,
+  "frames": 25455,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "clean_plate_with_eraser",
+  "season": "season_POC22027_2026_04_18_14_25_36_train",
+  "split": "train",
+  "episodes": 93,
+  "frames": 51476,
+  "thumb_index_contact_h": 0.0022
+ },
+ {
+  "task": "clean_plate_with_eraser",
+  "season": "season_POC22027_2026_04_18_16_43_25_train",
+  "split": "train",
+  "episodes": 49,
+  "frames": 27456,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "clean_plate_with_eraser",
+  "season": "season_POC22027_2026_04_18_19_27_11_train",
+  "split": "train",
+  "episodes": 136,
+  "frames": 67687,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "collect_toys_into_basket",
+  "season": "season_POC22018_2026_05_21_11_31_09_train",
+  "split": "train",
+  "episodes": 49,
+  "frames": 48359,
+  "thumb_index_contact_h": 0.0092
+ },
+ {
+  "task": "collect_toys_into_basket",
+  "season": "season_POC22018_2026_05_22_10_47_16_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 8691,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "collect_toys_into_basket",
+  "season": "season_POC22018_2026_05_22_13_43_26_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 13252,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "collect_toys_into_basket",
+  "season": "season_POC22018_2026_05_22_15_41_37_train",
+  "split": "train",
+  "episodes": 10,
+  "frames": 10596,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "collect_toys_into_basket",
+  "season": "season_POC22018_2026_05_22_19_48_01_train",
+  "split": "train",
+  "episodes": 5,
+  "frames": 5398,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_07_15_05_20_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 9927,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_07_15_22_02_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 10892,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_07_15_52_30_train",
+  "split": "train",
+  "episodes": 99,
+  "frames": 129433,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_07_19_38_57_train",
+  "split": "train",
+  "episodes": 79,
+  "frames": 96847,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_08_10_22_42_train",
+  "split": "train",
+  "episodes": 67,
+  "frames": 86798,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_08_13_42_01_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 27382,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_08_14_12_49_train",
+  "split": "train",
+  "episodes": 99,
+  "frames": 114996,
+  "thumb_index_contact_h": 0.0059
+ },
+ {
+  "task": "collect_waste_into_bin",
+  "season": "season_POC22027_2026_06_08_17_17_22_train",
+  "split": "train",
+  "episodes": 128,
+  "frames": 144865,
+  "thumb_index_contact_h": 0.0025
+ },
+ {
+  "task": "cover_ball_with_cup",
+  "season": "season_POC22018_2026_05_06_10_43_34_train",
+  "split": "train",
+  "episodes": 119,
+  "frames": 45703,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "cover_ball_with_cup",
+  "season": "season_POC22018_2026_05_06_13_59_12_train",
+  "split": "train",
+  "episodes": 146,
+  "frames": 56845,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "cover_ball_with_cup",
+  "season": "season_POC22018_2026_05_06_16_59_53_train",
+  "split": "train",
+  "episodes": 115,
+  "frames": 44061,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "cover_ball_with_cup",
+  "season": "season_POC22018_2026_05_06_19_22_55_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 11317,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "cover_ball_with_cup",
+  "season": "season_POC22018_2026_05_06_20_32_31_train",
+  "split": "train",
+  "episodes": 83,
+  "frames": 31030,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_29_15_54_28_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 48396,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_29_19_18_10_train",
+  "split": "train",
+  "episodes": 60,
+  "frames": 54222,
+  "thumb_index_contact_h": 0.0041
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_29_20_36_04_train",
+  "split": "train",
+  "episodes": 55,
+  "frames": 46681,
+  "thumb_index_contact_h": 0.0024
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_30_10_25_28_train",
+  "split": "train",
+  "episodes": 61,
+  "frames": 53708,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_30_11_16_03_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 36320,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_30_16_58_55_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 47029,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_30_19_13_56_train",
+  "split": "train",
+  "episodes": 42,
+  "frames": 27532,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_30_20_06_09_train",
+  "split": "train",
+  "episodes": 15,
+  "frames": 9452,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_31_11_22_07_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 12053,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "empty_dustpan_into_bin",
+  "season": "season_POC22054_2026_05_31_13_41_47_train",
+  "split": "train",
+  "episodes": 77,
+  "frames": 44192,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_16_42_05_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 24520,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_17_45_48_train",
+  "split": "train",
+  "episodes": 36,
+  "frames": 57917,
+  "thumb_index_contact_h": 0.0055
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_20_21_14_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 12816,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_20_46_09_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 1490,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_20_53_48_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 1679,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_03_21_03_46_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 3058,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_10_46_00_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 6243,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_11_18_18_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 11230,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_11_34_43_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 31754,
+  "thumb_index_contact_h": 0.0039
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_14_04_59_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 9769,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_14_17_17_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 67601,
+  "thumb_index_contact_h": 0.0096
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_15_56_19_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 25916,
+  "thumb_index_contact_h": 0.0041
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_16_20_07_train",
+  "split": "train",
+  "episodes": 3,
+  "frames": 3871,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_17_16_27_train",
+  "split": "train",
+  "episodes": 15,
+  "frames": 20314,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_19_12_30_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 16637,
+  "thumb_index_contact_h": 0.0025
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_19_29_42_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 29823,
+  "thumb_index_contact_h": 0.0065
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_20_02_15_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 11849,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_20_18_58_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 8115,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_20_29_31_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 25714,
+  "thumb_index_contact_h": 0.0049
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_04_21_06_46_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 10846,
+  "thumb_index_contact_h": 0.0019
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_10_37_56_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 1737,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_10_43_09_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 11299,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_10_59_22_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 7546,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_11_22_27_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 4848,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_13_38_44_train",
+  "split": "train",
+  "episodes": 48,
+  "frames": 55278,
+  "thumb_index_contact_h": 0.0105
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_14_39_57_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 9876,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_14_54_24_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 40079,
+  "thumb_index_contact_h": 0.0049
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_16_01_01_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 26363,
+  "thumb_index_contact_h": 0.0034
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_16_24_22_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 26696,
+  "thumb_index_contact_h": 0.0052
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_17_10_12_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 19754,
+  "thumb_index_contact_h": 0.0022
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_19_09_04_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 14369,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_19_35_29_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 26385,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_20_27_58_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 2194,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_05_20_47_06_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 9008,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_14_21_11_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 25965,
+  "thumb_index_contact_h": 0.0036
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_15_19_11_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 2477,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_15_25_52_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 2542,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_15_31_01_train",
+  "split": "train",
+  "episodes": 16,
+  "frames": 18841,
+  "thumb_index_contact_h": 0.0033
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_15_57_58_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 22433,
+  "thumb_index_contact_h": 0.0033
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_16_42_23_train",
+  "split": "train",
+  "episodes": 15,
+  "frames": 17267,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_19_08_48_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 21562,
+  "thumb_index_contact_h": 0.004
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_06_19_49_18_train",
+  "split": "train",
+  "episodes": 31,
+  "frames": 35155,
+  "thumb_index_contact_h": 0.0061
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_07_10_30_58_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 7875,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_07_10_42_32_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 12458,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_07_11_06_02_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 25796,
+  "thumb_index_contact_h": 0.0024
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_07_14_13_40_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 13164,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "fit_trash_bag_into_bin",
+  "season": "season_POC22027_2026_06_07_14_30_32_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 10314,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "fold_towel",
+  "season": "season_POC22027_2026_05_13_14_18_58_train",
+  "split": "train",
+  "episodes": 275,
+  "frames": 327885,
+  "thumb_index_contact_h": 0.0887
+ },
+ {
+  "task": "fold_towel",
+  "season": "season_POC22027_2026_05_14_13_47_07_train",
+  "split": "train",
+  "episodes": 42,
+  "frames": 51620,
+  "thumb_index_contact_h": 0.0089
+ },
+ {
+  "task": "fold_towel",
+  "season": "season_POC22027_2026_05_14_15_37_36_train",
+  "split": "train",
+  "episodes": 142,
+  "frames": 167696,
+  "thumb_index_contact_h": 0.0465
+ },
+ {
+  "task": "grind_medicine_with_mortar_and_pestle",
+  "season": "season_POC22027_2026_05_25_10_59_06_train",
+  "split": "train",
+  "episodes": 45,
+  "frames": 71276,
+  "thumb_index_contact_h": 0.0067
+ },
+ {
+  "task": "grind_medicine_with_mortar_and_pestle",
+  "season": "season_POC22027_2026_05_25_15_53_15_train",
+  "split": "train",
+  "episodes": 44,
+  "frames": 51009,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "grind_medicine_with_mortar_and_pestle",
+  "season": "season_POC22027_2026_05_25_19_13_03_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 43083,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "grind_medicine_with_mortar_and_pestle",
+  "season": "season_POC22027_2026_05_25_21_26_57_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 11227,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "hammer_nails",
+  "season": "season_POC22048_2026_05_20_16_40_10_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 46875,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "hammer_nails",
+  "season": "season_POC22048_2026_05_21_10_22_47_train",
+  "split": "train",
+  "episodes": 400,
+  "frames": 284657,
+  "thumb_index_contact_h": 0.0548
+ },
+ {
+  "task": "hammer_nails",
+  "season": "season_POC22048_2026_05_22_10_21_37_train",
+  "split": "train",
+  "episodes": 530,
+  "frames": 467045,
+  "thumb_index_contact_h": 0.0801
+ },
+ {
+  "task": "hammer_nails",
+  "season": "season_POC22048_2026_05_25_10_16_01_train",
+  "split": "train",
+  "episodes": 73,
+  "frames": 63091,
+  "thumb_index_contact_h": 0.0234
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_16_13_39_51_train",
+  "split": "train",
+  "episodes": 48,
+  "frames": 109880,
+  "thumb_index_contact_h": 0.0249
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_16_16_20_01_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 121944,
+  "thumb_index_contact_h": 0.0274
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_16_19_21_07_train",
+  "split": "train",
+  "episodes": 59,
+  "frames": 114579,
+  "thumb_index_contact_h": 0.0206
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_17_10_34_57_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 26995,
+  "thumb_index_contact_h": 0.0043
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_17_13_51_16_train",
+  "split": "train",
+  "episodes": 50,
+  "frames": 90029,
+  "thumb_index_contact_h": 0.0133
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_17_15_34_25_train",
+  "split": "train",
+  "episodes": 79,
+  "frames": 127827,
+  "thumb_index_contact_h": 0.0191
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_18_10_24_09_train",
+  "split": "train",
+  "episodes": 40,
+  "frames": 66273,
+  "thumb_index_contact_h": 0.0074
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_18_20_47_26_train",
+  "split": "train",
+  "episodes": 5,
+  "frames": 12174,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_19_14_21_54_train",
+  "split": "train",
+  "episodes": 3,
+  "frames": 7021,
+  "thumb_index_contact_h": 0.0061
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_19_14_48_24_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 21701,
+  "thumb_index_contact_h": 0.0084
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_19_16_12_47_train",
+  "split": "train",
+  "episodes": 37,
+  "frames": 74267,
+  "thumb_index_contact_h": 0.0486
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_19_19_18_04_train",
+  "split": "train",
+  "episodes": 51,
+  "frames": 99789,
+  "thumb_index_contact_h": 0.0492
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_21_11_14_35_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 19585,
+  "thumb_index_contact_h": 0.0062
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_21_14_05_51_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 44559,
+  "thumb_index_contact_h": 0.0117
+ },
+ {
+  "task": "hang_garment_on_hanger",
+  "season": "season_POC22048_2026_06_21_16_12_36_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 42676,
+  "thumb_index_contact_h": 0.0117
+ },
+ {
+  "task": "insert_batteries_into_charger",
+  "season": "season_POC22032_2026_05_04_10_25_37_train",
+  "split": "train",
+  "episodes": 115,
+  "frames": 209481,
+  "thumb_index_contact_h": 0.0207
+ },
+ {
+  "task": "insert_batteries_into_charger",
+  "season": "season_POC22032_2026_05_05_10_26_08_train",
+  "split": "train",
+  "episodes": 126,
+  "frames": 255921,
+  "thumb_index_contact_h": 0.0193
+ },
+ {
+  "task": "insert_batteries_into_charger",
+  "season": "season_POC22032_2026_05_05_19_34_58_train",
+  "split": "train",
+  "episodes": 217,
+  "frames": 376243,
+  "thumb_index_contact_h": 0.0538
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_09_10_31_35_train",
+  "split": "train",
+  "episodes": 50,
+  "frames": 53663,
+  "thumb_index_contact_h": 0.0099
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_09_15_13_01_train",
+  "split": "train",
+  "episodes": 48,
+  "frames": 40252,
+  "thumb_index_contact_h": 0.0084
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_09_17_03_24_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 10152,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_09_19_18_47_train",
+  "split": "train",
+  "episodes": 99,
+  "frames": 80822,
+  "thumb_index_contact_h": 0.0166
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_10_10_22_29_train",
+  "split": "train",
+  "episodes": 67,
+  "frames": 67465,
+  "thumb_index_contact_h": 0.0111
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_10_13_50_30_train",
+  "split": "train",
+  "episodes": 169,
+  "frames": 144339,
+  "thumb_index_contact_h": 0.0387
+ },
+ {
+  "task": "insert_batteries_into_device",
+  "season": "season_POC22027_2026_06_10_19_07_29_train",
+  "split": "train",
+  "episodes": 70,
+  "frames": 59820,
+  "thumb_index_contact_h": 0.0206
+ },
+ {
+  "task": "insert_knife_into_cutlery_bin",
+  "season": "season_POC22018_2026_05_04_11_13_23_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 36145,
+  "thumb_index_contact_h": 0.0148
+ },
+ {
+  "task": "insert_knife_into_cutlery_bin",
+  "season": "season_POC22018_2026_05_04_14_15_30_train",
+  "split": "train",
+  "episodes": 160,
+  "frames": 75121,
+  "thumb_index_contact_h": 0.0372
+ },
+ {
+  "task": "insert_knife_into_cutlery_bin",
+  "season": "season_POC22018_2026_05_04_16_07_39_train",
+  "split": "train",
+  "episodes": 108,
+  "frames": 50971,
+  "thumb_index_contact_h": 0.0256
+ },
+ {
+  "task": "insert_knife_into_cutlery_bin",
+  "season": "season_POC22018_2026_05_04_17_14_15_train",
+  "split": "train",
+  "episodes": 159,
+  "frames": 69876,
+  "thumb_index_contact_h": 0.0372
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_13_58_40_train",
+  "split": "train",
+  "episodes": 110,
+  "frames": 42874,
+  "thumb_index_contact_h": 0.007
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_14_57_46_train",
+  "split": "train",
+  "episodes": 115,
+  "frames": 46285,
+  "thumb_index_contact_h": 0.0022
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_16_19_30_train",
+  "split": "train",
+  "episodes": 44,
+  "frames": 21030,
+  "thumb_index_contact_h": 0.0031
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_17_16_26_train",
+  "split": "train",
+  "episodes": 48,
+  "frames": 19584,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_19_22_03_train",
+  "split": "train",
+  "episodes": 41,
+  "frames": 31050,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "insert_plug_into_socket",
+  "season": "season_POC22007_2026_03_18_19_36_01_train",
+  "split": "train",
+  "episodes": 58,
+  "frames": 22903,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "insert_socket_module_into_board",
+  "season": "season_POC22048_2026_05_23_14_14_19_train",
+  "split": "train",
+  "episodes": 450,
+  "frames": 247785,
+  "thumb_index_contact_h": 0.0289
+ },
+ {
+  "task": "insert_socket_module_into_board",
+  "season": "season_POC22048_2026_05_24_10_48_48_train",
+  "split": "train",
+  "episodes": 507,
+  "frames": 264834,
+  "thumb_index_contact_h": 0.0187
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_11_11_02_44_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 56607,
+  "thumb_index_contact_h": 0.0052
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_11_13_52_38_train",
+  "split": "train",
+  "episodes": 39,
+  "frames": 211453,
+  "thumb_index_contact_h": 0.0096
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_11_19_12_21_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 108670,
+  "thumb_index_contact_h": 0.0044
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_12_11_20_34_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 37364,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_12_14_50_46_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 34681,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_12_16_24_22_train",
+  "split": "train",
+  "episodes": 14,
+  "frames": 63984,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_12_20_26_27_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 76010,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_13_10_40_23_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 52463,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_13_11_23_49_train",
+  "split": "train",
+  "episodes": 50,
+  "frames": 201404,
+  "thumb_index_contact_h": 0.0052
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_13_19_24_07_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 61718,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_13_20_36_34_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 31890,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_14_10_05_19_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 43429,
+  "thumb_index_contact_h": 0.0025
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_14_11_21_44_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 42625,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_14_15_07_53_train",
+  "split": "train",
+  "episodes": 16,
+  "frames": 57502,
+  "thumb_index_contact_h": 0.0037
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_14_19_21_42_train",
+  "split": "train",
+  "episodes": 16,
+  "frames": 56062,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_15_13_53_21_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 116721,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_15_16_25_17_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 15598,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_15_17_01_17_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 25492,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_15_19_30_04_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 82468,
+  "thumb_index_contact_h": 0.0036
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_16_10_49_06_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 28302,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_16_13_50_14_train",
+  "split": "train",
+  "episodes": 41,
+  "frames": 137258,
+  "thumb_index_contact_h": 0.0041
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_16_17_35_00_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 51359,
+  "thumb_index_contact_h": 0.0028
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_17_15_15_43_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 9715,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_17_15_43_46_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 8107,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_17_19_14_17_train",
+  "split": "train",
+  "episodes": 16,
+  "frames": 134670,
+  "thumb_index_contact_h": 0.0065
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_18_10_44_19_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 54783,
+  "thumb_index_contact_h": 0.0036
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_18_14_07_35_train",
+  "split": "train",
+  "episodes": 31,
+  "frames": 215280,
+  "thumb_index_contact_h": 0.0046
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_18_19_11_28_train",
+  "split": "train",
+  "episodes": 10,
+  "frames": 31605,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_18_20_47_14_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 26524,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_20_11_28_46_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 150796,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_20_15_54_39_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 8841,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_20_16_43_45_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 24131,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "iron_garment",
+  "season": "season_POC22027_2026_06_20_19_28_29_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 20239,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22054_2026_05_23_15_03_06_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 36291,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22054_2026_05_23_16_02_34_train",
+  "split": "train",
+  "episodes": 66,
+  "frames": 114439,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_10_57_48_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 54965,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_13_41_13_train",
+  "split": "train",
+  "episodes": 110,
+  "frames": 171207,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_16_47_57_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 36969,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_17_20_11_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 30107,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_19_05_47_train",
+  "split": "train",
+  "episodes": 87,
+  "frames": 143353,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_21_58_41_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 37989,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_22_22_36_34_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 14181,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "nest_cups",
+  "season": "season_POC22061_2026_05_23_21_18_34_train",
+  "split": "train",
+  "episodes": 72,
+  "frames": 124100,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "organize_objects_in_drawer",
+  "season": "season_POC22007_2026_03_21_10_51_38_train",
+  "split": "train",
+  "episodes": 38,
+  "frames": 44751,
+  "thumb_index_contact_h": 0.0273
+ },
+ {
+  "task": "organize_objects_in_drawer",
+  "season": "season_POC22007_2026_03_21_15_07_03_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 34016,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "organize_objects_in_drawer",
+  "season": "season_POC22007_2026_03_21_16_33_37_train",
+  "split": "train",
+  "episodes": 14,
+  "frames": 12312,
+  "thumb_index_contact_h": 0.011
+ },
+ {
+  "task": "organize_objects_in_drawer",
+  "season": "season_POC22007_2026_03_21_17_31_10_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 23498,
+  "thumb_index_contact_h": 0.0169
+ },
+ {
+  "task": "organize_objects_in_drawer",
+  "season": "season_POC22007_2026_03_22_15_10_21_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 1060,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_11_14_32_10_train",
+  "split": "train",
+  "episodes": 7,
+  "frames": 24690,
+  "thumb_index_contact_h": 0.0046
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_11_19_40_22_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 75423,
+  "thumb_index_contact_h": 0.0145
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_12_14_29_03_train",
+  "split": "train",
+  "episodes": 18,
+  "frames": 59659,
+  "thumb_index_contact_h": 0.0104
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_12_16_41_57_train",
+  "split": "train",
+  "episodes": 14,
+  "frames": 45465,
+  "thumb_index_contact_h": 0.0049
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_13_15_22_23_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 67604,
+  "thumb_index_contact_h": 0.0102
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_16_11_22_09_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 20246,
+  "thumb_index_contact_h": 0.0037
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_16_13_54_36_train",
+  "split": "train",
+  "episodes": 55,
+  "frames": 178544,
+  "thumb_index_contact_h": 0.0329
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_16_19_15_42_train",
+  "split": "train",
+  "episodes": 29,
+  "frames": 90170,
+  "thumb_index_contact_h": 0.0117
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_17_10_32_46_train",
+  "split": "train",
+  "episodes": 22,
+  "frames": 73374,
+  "thumb_index_contact_h": 0.0077
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_17_14_31_57_train",
+  "split": "train",
+  "episodes": 49,
+  "frames": 152572,
+  "thumb_index_contact_h": 0.021
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_17_19_18_59_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 96771,
+  "thumb_index_contact_h": 0.0098
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_18_10_37_29_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 59414,
+  "thumb_index_contact_h": 0.0061
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_18_14_16_50_train",
+  "split": "train",
+  "episodes": 28,
+  "frames": 93921,
+  "thumb_index_contact_h": 0.007
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_18_16_18_47_train",
+  "split": "train",
+  "episodes": 37,
+  "frames": 117115,
+  "thumb_index_contact_h": 0.0096
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_18_19_35_05_train",
+  "split": "train",
+  "episodes": 38,
+  "frames": 110326,
+  "thumb_index_contact_h": 0.0129
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_19_11_31_21_train",
+  "split": "train",
+  "episodes": 49,
+  "frames": 159478,
+  "thumb_index_contact_h": 0.0262
+ },
+ {
+  "task": "pack_blueberries_in_bag",
+  "season": "season_POC22065_2026_06_19_20_14_25_train",
+  "split": "train",
+  "episodes": 40,
+  "frames": 108645,
+  "thumb_index_contact_h": 0.0119
+ },
+ {
+  "task": "place_ball_in_box",
+  "season": "season_POC22018_2026_04_30_15_47_22_train",
+  "split": "train",
+  "episodes": 74,
+  "frames": 27361,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "place_ball_in_box",
+  "season": "season_POC22018_2026_04_30_19_15_39_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 8112,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "place_ball_in_box",
+  "season": "season_POC22018_2026_04_30_20_45_23_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 5199,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "place_ball_in_cup_then_cup_in_box",
+  "season": "season_POC22018_2026_05_06_19_46_05_train",
+  "split": "train",
+  "episodes": 80,
+  "frames": 49223,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "place_ball_in_cup_then_cup_in_box",
+  "season": "season_POC22018_2026_05_07_10_20_53_train",
+  "split": "train",
+  "episodes": 164,
+  "frames": 88792,
+  "thumb_index_contact_h": 0.0059
+ },
+ {
+  "task": "place_ball_in_cup_then_cup_in_box",
+  "season": "season_POC22018_2026_05_07_13_43_30_train",
+  "split": "train",
+  "episodes": 56,
+  "frames": 32258,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "place_ball_in_cup_then_cup_in_box",
+  "season": "season_POC22018_2026_05_07_14_19_37_train",
+  "split": "train",
+  "episodes": 156,
+  "frames": 82660,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_19_17_06_13_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 10251,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_19_19_19_32_train",
+  "split": "train",
+  "episodes": 29,
+  "frames": 30766,
+  "thumb_index_contact_h": 0.0185
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_19_19_59_08_train",
+  "split": "train",
+  "episodes": 10,
+  "frames": 11855,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_19_20_45_03_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 8859,
+  "thumb_index_contact_h": 0.0043
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_20_10_23_05_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 15532,
+  "thumb_index_contact_h": 0.004
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_20_11_00_23_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 4539,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_20_13_43_27_train",
+  "split": "train",
+  "episodes": 1,
+  "frames": 1722,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_20_19_12_57_train",
+  "split": "train",
+  "episodes": 43,
+  "frames": 34868,
+  "thumb_index_contact_h": 0.0181
+ },
+ {
+  "task": "place_books_on_shelf",
+  "season": "season_POC22007_2026_03_20_20_12_02_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 14838,
+  "thumb_index_contact_h": 0.02
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22018_2026_05_13_11_07_06_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 68116,
+  "thumb_index_contact_h": 0.0105
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22027_2026_05_10_21_20_40_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 37112,
+  "thumb_index_contact_h": 0.0121
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_06_13_36_14_train",
+  "split": "train",
+  "episodes": 142,
+  "frames": 390600,
+  "thumb_index_contact_h": 0.0188
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_07_10_15_34_train",
+  "split": "train",
+  "episodes": 66,
+  "frames": 174100,
+  "thumb_index_contact_h": 0.0071
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_08_16_53_35_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 69456,
+  "thumb_index_contact_h": 0.0055
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_08_21_17_49_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 47119,
+  "thumb_index_contact_h": 0.0135
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_09_10_10_27_train",
+  "split": "train",
+  "episodes": 13,
+  "frames": 33896,
+  "thumb_index_contact_h": 0.0081
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_10_10_24_27_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 67054,
+  "thumb_index_contact_h": 0.0077
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_15_19_17_07_train",
+  "split": "train",
+  "episodes": 62,
+  "frames": 146072,
+  "thumb_index_contact_h": 0.0092
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_16_10_11_51_train",
+  "split": "train",
+  "episodes": 45,
+  "frames": 90820,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_16_13_38_10_train",
+  "split": "train",
+  "episodes": 21,
+  "frames": 48496,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_16_14_10_56_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 38726,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_16_16_11_25_train",
+  "split": "train",
+  "episodes": 44,
+  "frames": 88409,
+  "thumb_index_contact_h": 0.0043
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_16_19_11_28_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 66077,
+  "thumb_index_contact_h": 0.0043
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_10_11_40_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 92421,
+  "thumb_index_contact_h": 0.0067
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_13_45_06_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 40638,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_14_23_49_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 41021,
+  "thumb_index_contact_h": 0.0028
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_15_53_51_train",
+  "split": "train",
+  "episodes": 50,
+  "frames": 97378,
+  "thumb_index_contact_h": 0.0074
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_19_12_20_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 62877,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22032_2026_05_17_20_09_08_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 18596,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "place_coffee_filter_in_dripper",
+  "season": "season_POC22061_2026_05_18_16_35_55_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 67046,
+  "thumb_index_contact_h": 0.0102
+ },
+ {
+  "task": "place_cup_on_plate",
+  "season": "season_POC22018_2026_05_05_10_39_06_train",
+  "split": "train",
+  "episodes": 47,
+  "frames": 19071,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "place_cup_on_plate",
+  "season": "season_POC22018_2026_05_05_14_12_01_train",
+  "split": "train",
+  "episodes": 94,
+  "frames": 35037,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "place_cup_on_plate",
+  "season": "season_POC22018_2026_05_05_14_53_54_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 10485,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "place_cup_on_plate",
+  "season": "season_POC22018_2026_05_05_16_44_04_train",
+  "split": "train",
+  "episodes": 256,
+  "frames": 85289,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_15_10_58_51_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 56153,
+  "thumb_index_contact_h": 0.0151
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_15_14_10_47_train",
+  "split": "train",
+  "episodes": 93,
+  "frames": 53884,
+  "thumb_index_contact_h": 0.019
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_15_15_38_42_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 34544,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_15_17_38_17_train",
+  "split": "train",
+  "episodes": 67,
+  "frames": 36828,
+  "thumb_index_contact_h": 0.015
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_15_19_44_24_train",
+  "split": "train",
+  "episodes": 34,
+  "frames": 35221,
+  "thumb_index_contact_h": 0.001
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_16_10_22_15_train",
+  "split": "train",
+  "episodes": 80,
+  "frames": 43566,
+  "thumb_index_contact_h": 0.0247
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22007_2026_03_16_13_58_02_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 15282,
+  "thumb_index_contact_h": 0.0126
+ },
+ {
+  "task": "place_fruits_in_basket",
+  "season": "season_POC22018_2026_03_10_11_17_29_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 11510,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_07_16_40_12_train",
+  "split": "train",
+  "episodes": 59,
+  "frames": 48043,
+  "thumb_index_contact_h": 0.0218
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_07_19_49_46_train",
+  "split": "train",
+  "episodes": 160,
+  "frames": 99188,
+  "thumb_index_contact_h": 0.0575
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_08_19_23_24_train",
+  "split": "train",
+  "episodes": 27,
+  "frames": 16936,
+  "thumb_index_contact_h": 0.0102
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_08_19_38_47_train",
+  "split": "train",
+  "episodes": 123,
+  "frames": 75638,
+  "thumb_index_contact_h": 0.0184
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_08_21_11_34_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 21534,
+  "thumb_index_contact_h": 0.0025
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_09_10_15_27_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 15234,
+  "thumb_index_contact_h": 0.0056
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_09_10_36_24_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 19821,
+  "thumb_index_contact_h": 0.0064
+ },
+ {
+  "task": "place_knife_and_fork_on_plate",
+  "season": "season_POC22018_2026_05_09_11_40_47_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 17930,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "pry_nails_from_board",
+  "season": "season_POC22018_2026_04_28_14_53_05_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 12262,
+  "thumb_index_contact_h": 0.0006
+ },
+ {
+  "task": "pry_nails_from_board",
+  "season": "season_POC22018_2026_04_28_17_20_04_train",
+  "split": "train",
+  "episodes": 10,
+  "frames": 7425,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "pry_nails_from_board",
+  "season": "season_POC22018_2026_04_29_14_42_19_train",
+  "split": "train",
+  "episodes": 2,
+  "frames": 1487,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "relocate_tennis_ball",
+  "season": "season_POC22018_2026_05_29_11_16_12_train",
+  "split": "train",
+  "episodes": 450,
+  "frames": 157112,
+  "thumb_index_contact_h": 0.0018
+ },
+ {
+  "task": "remove_block_from_box",
+  "season": "season_POC22018_2026_05_01_10_36_40_train",
+  "split": "train",
+  "episodes": 66,
+  "frames": 26029,
+  "thumb_index_contact_h": 0.0087
+ },
+ {
+  "task": "remove_block_from_box",
+  "season": "season_POC22018_2026_05_01_14_06_37_train",
+  "split": "train",
+  "episodes": 76,
+  "frames": 28599,
+  "thumb_index_contact_h": 0.0108
+ },
+ {
+  "task": "remove_block_from_box",
+  "season": "season_POC22018_2026_05_01_15_34_56_train",
+  "split": "train",
+  "episodes": 64,
+  "frames": 22474,
+  "thumb_index_contact_h": 0.0081
+ },
+ {
+  "task": "remove_block_from_box",
+  "season": "season_POC22018_2026_05_01_16_22_53_train",
+  "split": "train",
+  "episodes": 58,
+  "frames": 20815,
+  "thumb_index_contact_h": 0.0061
+ },
+ {
+  "task": "remove_block_from_box",
+  "season": "season_POC22018_2026_05_01_19_17_40_train",
+  "split": "train",
+  "episodes": 124,
+  "frames": 44404,
+  "thumb_index_contact_h": 0.0127
+ },
+ {
+  "task": "reorient_and_relocate_carton",
+  "season": "season_POC22050_2026_06_02_15_42_17_train",
+  "split": "train",
+  "episodes": 94,
+  "frames": 52047,
+  "thumb_index_contact_h": 0.0101
+ },
+ {
+  "task": "reorient_and_relocate_carton",
+  "season": "season_POC22050_2026_06_02_19_12_07_train",
+  "split": "train",
+  "episodes": 253,
+  "frames": 129262,
+  "thumb_index_contact_h": 0.0181
+ },
+ {
+  "task": "reorient_cup_upright",
+  "season": "season_POC22018_2026_04_29_16_50_36_train",
+  "split": "train",
+  "episodes": 87,
+  "frames": 33083,
+  "thumb_index_contact_h": 0.0052
+ },
+ {
+  "task": "reorient_cup_upright",
+  "season": "season_POC22018_2026_04_29_19_05_26_train",
+  "split": "train",
+  "episodes": 142,
+  "frames": 50529,
+  "thumb_index_contact_h": 0.0086
+ },
+ {
+  "task": "reorient_cup_upright",
+  "season": "season_POC22018_2026_04_29_20_48_38_train",
+  "split": "train",
+  "episodes": 43,
+  "frames": 13972,
+  "thumb_index_contact_h": 0.0033
+ },
+ {
+  "task": "reorient_cup_upright",
+  "season": "season_POC22018_2026_04_30_14_04_22_train",
+  "split": "train",
+  "episodes": 103,
+  "frames": 37533,
+  "thumb_index_contact_h": 0.0079
+ },
+ {
+  "task": "reorient_cup_upright",
+  "season": "season_POC22018_2026_04_30_15_14_54_train",
+  "split": "train",
+  "episodes": 45,
+  "frames": 16456,
+  "thumb_index_contact_h": 0.0058
+ },
+ {
+  "task": "scrub_cup_interior",
+  "season": "season_POC22027_2026_05_03_14_26_35_train",
+  "split": "train",
+  "episodes": 277,
+  "frames": 130139,
+  "thumb_index_contact_h": 0.0147
+ },
+ {
+  "task": "scrub_cup_interior",
+  "season": "season_POC22027_2026_05_04_11_13_15_train",
+  "split": "train",
+  "episodes": 204,
+  "frames": 184262,
+  "thumb_index_contact_h": 0.0283,
+  "force_label_issue": "right index force up to 224 N, unchecked"
+ },
+ {
+  "task": "seal_box_with_tape",
+  "season": "season_POC22027_2026_05_24_16_17_24_train",
+  "split": "train",
+  "episodes": 115,
+  "frames": 208648,
+  "thumb_index_contact_h": 0.0287
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_11_10_54_train",
+  "split": "train",
+  "episodes": 26,
+  "frames": 34469,
+  "thumb_index_contact_h": 0.0108
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_13_34_28_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 26611,
+  "thumb_index_contact_h": 0.0053
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_14_06_10_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 42135,
+  "thumb_index_contact_h": 0.017
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_15_16_38_train",
+  "split": "train",
+  "episodes": 19,
+  "frames": 24008,
+  "thumb_index_contact_h": 0.0079
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_17_00_09_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 62694,
+  "thumb_index_contact_h": 0.0187
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_22_19_40_55_train",
+  "split": "train",
+  "episodes": 57,
+  "frames": 86553,
+  "thumb_index_contact_h": 0.0243
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_23_10_21_20_train",
+  "split": "train",
+  "episodes": 60,
+  "frames": 76387,
+  "thumb_index_contact_h": 0.0218
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_23_13_55_04_train",
+  "split": "train",
+  "episodes": 70,
+  "frames": 95082,
+  "thumb_index_contact_h": 0.0332
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_23_15_30_48_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 88139,
+  "thumb_index_contact_h": 0.031
+ },
+ {
+  "task": "secure_coiled_cable_with_velcro_tie",
+  "season": "season_POC22061_2026_06_23_19_13_50_train",
+  "split": "train",
+  "episodes": 80,
+  "frames": 96347,
+  "thumb_index_contact_h": 0.0319
+ },
+ {
+  "task": "sort_utensils",
+  "season": "season_POC22018_2026_05_26_11_19_03_train",
+  "split": "train",
+  "episodes": 110,
+  "frames": 140724,
+  "thumb_index_contact_h": 0.0292
+ },
+ {
+  "task": "sort_utensils",
+  "season": "season_POC22018_2026_05_27_10_29_06_train",
+  "split": "train",
+  "episodes": 186,
+  "frames": 198715,
+  "thumb_index_contact_h": 0.0693
+ },
+ {
+  "task": "sort_utensils",
+  "season": "season_POC22018_2026_05_28_13_49_01_train",
+  "split": "train",
+  "episodes": 32,
+  "frames": 35132,
+  "thumb_index_contact_h": 0.0121
+ },
+ {
+  "task": "sort_utensils",
+  "season": "season_POC22018_2026_05_28_16_06_40_train",
+  "split": "train",
+  "episodes": 46,
+  "frames": 43759,
+  "thumb_index_contact_h": 0.0145
+ },
+ {
+  "task": "sort_utensils",
+  "season": "season_POC22018_2026_05_28_19_15_32_train",
+  "split": "train",
+  "episodes": 45,
+  "frames": 42521,
+  "thumb_index_contact_h": 0.0132
+ },
+ {
+  "task": "stack_napkins_in_holder",
+  "season": "season_POC22032_2026_05_01_14_38_00_train",
+  "split": "train",
+  "episodes": 66,
+  "frames": 103724,
+  "thumb_index_contact_h": 0.0019
+ },
+ {
+  "task": "stack_napkins_in_holder",
+  "season": "season_POC22032_2026_05_01_17_36_13_train",
+  "split": "train",
+  "episodes": 131,
+  "frames": 167380,
+  "thumb_index_contact_h": 0.0059
+ },
+ {
+  "task": "stack_napkins_in_holder",
+  "season": "season_POC22032_2026_05_02_14_11_57_train",
+  "split": "train",
+  "episodes": 87,
+  "frames": 88904,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "stack_napkins_in_holder",
+  "season": "season_POC22032_2026_05_03_14_22_55_train",
+  "split": "train",
+  "episodes": 57,
+  "frames": 48745,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "stack_napkins_in_holder",
+  "season": "season_POC22032_2026_05_03_15_03_53_train",
+  "split": "train",
+  "episodes": 156,
+  "frames": 137063,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "stack_two_plates",
+  "season": "season_POC22018_2026_05_02_14_10_27_train",
+  "split": "train",
+  "episodes": 124,
+  "frames": 48147,
+  "thumb_index_contact_h": 0.003
+ },
+ {
+  "task": "stack_two_plates",
+  "season": "season_POC22018_2026_05_02_15_41_46_train",
+  "split": "train",
+  "episodes": 123,
+  "frames": 48068,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "stack_two_plates",
+  "season": "season_POC22018_2026_05_02_17_01_21_train",
+  "split": "train",
+  "episodes": 110,
+  "frames": 42934,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "stack_two_plates",
+  "season": "season_POC22018_2026_05_02_20_37_25_train",
+  "split": "train",
+  "episodes": 134,
+  "frames": 46332,
+  "thumb_index_contact_h": 0.0004
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22018_2026_05_24_14_22_33_train",
+  "split": "train",
+  "episodes": 174,
+  "frames": 155520,
+  "thumb_index_contact_h": 0.008
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22018_2026_05_25_15_58_27_train",
+  "split": "train",
+  "episodes": 131,
+  "frames": 121505,
+  "thumb_index_contact_h": 0.0775
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_29_15_54_28_train",
+  "split": "train",
+  "episodes": 15,
+  "frames": 15668,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_29_19_18_10_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 15564,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_29_20_36_04_train",
+  "split": "train",
+  "episodes": 39,
+  "frames": 33012,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_30_10_25_28_train",
+  "split": "train",
+  "episodes": 61,
+  "frames": 53708,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_30_11_16_03_train",
+  "split": "train",
+  "episodes": 47,
+  "frames": 37270,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_30_16_58_55_train",
+  "split": "train",
+  "episodes": 68,
+  "frames": 47029,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_30_19_13_56_train",
+  "split": "train",
+  "episodes": 42,
+  "frames": 27532,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "sweep_waste_into_dustpan",
+  "season": "season_POC22054_2026_05_30_20_06_09_train",
+  "split": "train",
+  "episodes": 15,
+  "frames": 9452,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_10_33_41_train",
+  "split": "train",
+  "episodes": 3,
+  "frames": 3718,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_11_10_50_train",
+  "split": "train",
+  "episodes": 5,
+  "frames": 5481,
+  "thumb_index_contact_h": 0.0015
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_13_47_45_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 14217,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_14_41_56_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 5369,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_16_19_00_train",
+  "split": "train",
+  "episodes": 39,
+  "frames": 46342,
+  "thumb_index_contact_h": 0.0009
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_19_17_57_train",
+  "split": "train",
+  "episodes": 33,
+  "frames": 34002,
+  "thumb_index_contact_h": 0.0058
+ },
+ {
+  "task": "tighten_bottle_cap",
+  "season": "season_POC22007_2026_03_30_20_33_13_train",
+  "split": "train",
+  "episodes": 35,
+  "frames": 30564,
+  "thumb_index_contact_h": 0.0034,
+  "force_label_issue": "right thumb force constant"
+ },
+ {
+  "task": "tomato_boxed_lunch_packaging",
+  "season": "season_POC22048_2026_07_02_16_31_05_train",
+  "split": "train",
+  "episodes": 29,
+  "frames": 69493,
+  "thumb_index_contact_h": 0.0664
+ },
+ {
+  "task": "tomato_boxed_lunch_packaging",
+  "season": "season_POC22048_2026_07_03_19_22_39_train",
+  "split": "train",
+  "episodes": 25,
+  "frames": 67958,
+  "thumb_index_contact_h": 0.0647
+ },
+ {
+  "task": "tomato_boxed_lunch_packaging",
+  "season": "season_POC22048_2026_07_04_10_38_45_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 58489,
+  "thumb_index_contact_h": 0.0576
+ },
+ {
+  "task": "tomato_boxed_lunch_packaging",
+  "season": "season_POC22048_2026_07_05_19_21_16_train",
+  "split": "train",
+  "episodes": 20,
+  "frames": 47385,
+  "thumb_index_contact_h": 0.0521
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_03_31_14_01_57_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 68959,
+  "thumb_index_contact_h": 0.0181
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_03_31_19_43_40_train",
+  "split": "train",
+  "episodes": 9,
+  "frames": 19022,
+  "thumb_index_contact_h": 0.0047
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_01_13_46_52_train",
+  "split": "train",
+  "episodes": 12,
+  "frames": 24990,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_01_14_48_30_train",
+  "split": "train",
+  "episodes": 30,
+  "frames": 63368,
+  "thumb_index_contact_h": 0.0142
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_01_19_03_12_train",
+  "split": "train",
+  "episodes": 65,
+  "frames": 118839,
+  "thumb_index_contact_h": 0.0086
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_01_20_59_04_train",
+  "split": "train",
+  "episodes": 11,
+  "frames": 25515,
+  "thumb_index_contact_h": 0.0084
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_02_10_13_27_train",
+  "split": "train",
+  "episodes": 31,
+  "frames": 55746,
+  "thumb_index_contact_h": 0.0028
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_02_16_45_45_train",
+  "split": "train",
+  "episodes": 26,
+  "frames": 46033,
+  "thumb_index_contact_h": 0.0021
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_02_20_44_16_train",
+  "split": "train",
+  "episodes": 23,
+  "frames": 41535,
+  "thumb_index_contact_h": 0.0175
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_03_11_01_32_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 36435,
+  "thumb_index_contact_h": 0.001
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_03_14_36_57_train",
+  "split": "train",
+  "episodes": 41,
+  "frames": 65469,
+  "thumb_index_contact_h": 0.0052
+ },
+ {
+  "task": "transfer_liquid_with_dropper",
+  "season": "season_POC22018_2026_04_03_19_23_39_train",
+  "split": "train",
+  "episodes": 58,
+  "frames": 89918,
+  "thumb_index_contact_h": 0.011
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_03_15_02_33_train",
+  "split": "train",
+  "episodes": 24,
+  "frames": 16106,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_03_16_26_03_train",
+  "split": "train",
+  "episodes": 84,
+  "frames": 43783,
+  "thumb_index_contact_h": 0.0053
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_10_37_05_train",
+  "split": "train",
+  "episodes": 69,
+  "frames": 37946,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_11_12_34_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 8415,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_13_51_03_train",
+  "split": "train",
+  "episodes": 81,
+  "frames": 41962,
+  "thumb_index_contact_h": 0.0024
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_15_18_49_train",
+  "split": "train",
+  "episodes": 58,
+  "frames": 28206,
+  "thumb_index_contact_h": 0.0022
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_16_28_14_train",
+  "split": "train",
+  "episodes": 59,
+  "frames": 26275,
+  "thumb_index_contact_h": 0.0037
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_19_58_36_train",
+  "split": "train",
+  "episodes": 17,
+  "frames": 7240,
+  "thumb_index_contact_h": 0.0003
+ },
+ {
+  "task": "transfer_pills_between_cups",
+  "season": "season_POC22050_2026_06_04_20_15_42_train",
+  "split": "train",
+  "episodes": 70,
+  "frames": 29628,
+  "thumb_index_contact_h": 0.0027
+ },
+ {
+  "task": "transfer_salt_between_cups_with_spoon",
+  "season": "season_POC22048_2026_06_01_11_26_04_train",
+  "split": "train",
+  "episodes": 499,
+  "frames": 299954,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "transfer_salt_between_cups_with_spoon",
+  "season": "season_POC22048_2026_06_03_11_22_05_train",
+  "split": "train",
+  "episodes": 490,
+  "frames": 230002,
+  "thumb_index_contact_h": 0.0001
+ },
+ {
+  "task": "transfer_salt_between_cups_with_spoon",
+  "season": "season_POC22048_2026_06_04_11_03_46_train",
+  "split": "train",
+  "episodes": 257,
+  "frames": 166977,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "transfer_salt_between_cups_with_spoon",
+  "season": "season_POC22048_2026_06_04_19_38_54_train",
+  "split": "train",
+  "episodes": 237,
+  "frames": 134457,
+  "thumb_index_contact_h": 0.0
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_21_11_19_50_train",
+  "split": "train",
+  "episodes": 14,
+  "frames": 15478,
+  "thumb_index_contact_h": 0.0124
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_21_19_16_16_train",
+  "split": "train",
+  "episodes": 6,
+  "frames": 4492,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_21_20_44_43_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 2083,
+  "thumb_index_contact_h": 0.0007
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_22_10_21_45_train",
+  "split": "train",
+  "episodes": 8,
+  "frames": 9597,
+  "thumb_index_contact_h": 0.0016
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_22_13_46_13_train",
+  "split": "train",
+  "episodes": 3,
+  "frames": 4051,
+  "thumb_index_contact_h": 0.0012
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_22_15_06_33_train",
+  "split": "train",
+  "episodes": 4,
+  "frames": 4618,
+  "thumb_index_contact_h": 0.0013
+ },
+ {
+  "task": "turn_book_pages",
+  "season": "season_POC22027_2026_06_22_19_21_17_train",
+  "split": "train",
+  "episodes": 26,
+  "frames": 46737,
+  "thumb_index_contact_h": 0.0059
+ },
+ {
+  "task": "unscrew_bottle_cap",
+  "season": "season_POC22018_2026_05_30_13_58_57_train",
+  "split": "train",
+  "episodes": 143,
+  "frames": 114483,
+  "thumb_index_contact_h": 0.0098
+ },
+ {
+  "task": "unscrew_bottle_cap",
+  "season": "season_POC22018_2026_05_31_13_59_54_train",
+  "split": "train",
+  "episodes": 253,
+  "frames": 184525,
+  "thumb_index_contact_h": 0.0145
+ },
+ {
+  "task": "unscrew_bottle_cap",
+  "season": "season_POC22048_2026_06_29_13_44_42_train",
+  "split": "train",
+  "episodes": 49,
+  "frames": 52629,
+  "thumb_index_contact_h": 0.0176
+ }
+]

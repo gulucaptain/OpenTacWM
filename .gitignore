@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+/cache/
+/runs/
+/tactile_ae/tiles/
+/tactile_ae/run*/
+*.pt
+*.npy
+*.npz
+*.safetensors
+*.log
+*.mp4
